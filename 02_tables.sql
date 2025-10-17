@@ -1,0 +1,2 @@
+.table
+-- show tables;
